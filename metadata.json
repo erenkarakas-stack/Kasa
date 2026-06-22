@@ -1,0 +1,6 @@
+{
+  "name": "Kasa",
+  "description": "Banka hesap limitleri, ekşi hesaplar, kredi kartı borçları, ödeme tarihleri ve şifrelerinizi tamamen çevrimdışı ve güvenli bir şekilde saklayan kişisel finans kasası.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
